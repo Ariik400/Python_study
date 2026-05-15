@@ -43,5 +43,5 @@ r='["E", "W","C"]'
 r=r.replace(",","")
 r=r.replace('"',"")
 r=r.replace("[","")
-r=r.replace("]","")
+r=r.replace("[]","")
 print(r)
